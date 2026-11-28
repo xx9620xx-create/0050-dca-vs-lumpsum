@@ -1,0 +1,12 @@
+"item","value"
+"windows",160
+"dca_wins",2
+"win_rate",0.0125
+"wilson_lower",0.00343459915610117
+"wilson_upper",0.0444262615776807
+"D_median",-0.723625278238577
+"D_q05",-3.03571923353899
+"D_q95",-0.160443850410665
+"Dbatch_pos_share",0.375
+"mid_win_rate",0.0125
+"mid_D_median",-0.733227746126096
