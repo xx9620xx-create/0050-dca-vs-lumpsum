@@ -1,3 +1,4 @@
+<img width="654" height="510" alt="截圖 2026-11-29 晚上11 33 43" src="https://github.com/user-attachments/assets/b17b7969-221e-4f3a-b89b-9ec6eb2c4d50" />
 # Skill：除息資料完整性檢查（dividend-check）
 
 ## 名稱與用途
