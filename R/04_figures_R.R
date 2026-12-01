@@ -37,16 +37,7 @@ s    <- s[which(s$month == "2003-07"):which(s$month == "2026-10"), ]
 ret  <- s$tr_first[-1] / s$tr_first[-nrow(s)]
 rate <- s$rmonthly_savings[-nrow(s)]
 
-set.seed(2026)
-L <- 12; REPS <- 10000
-cat("自助法抽樣中（10,000 次，約 1 分鐘）...\n")
-boot <- t(replicate(REPS, {
-  st  <- sample.int(length(ret) - L + 1, ceiling(N_MONTHS / L), replace = TRUE)
-  idx <- as.vector(sapply(st, function(a) a:(a + L - 1)))[1:N_MONTHS]
-  fin <- sapply(simulate(c(1, cumprod(ret[idx])), rate[idx]), tail, 1)
-  decompose(fin)
-}))
-write.csv(boot, "results/bootstrap_draws_L12_R.csv", row.names = FALSE)
+boot <- read.csv("results/bootstrap_draws_L12_R.csv")
 
 draw_fig4 <- function() {
   par(mfrow = c(1, 2), mar = c(4.5, 4.5, 3, 1))

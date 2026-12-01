@@ -32,6 +32,7 @@ rows <- list()
 for (L in BLOCKS) {
   t0 <- Sys.time()
   sims <- t(replicate(B_REPS, bootstrap_once(L)))
+  if (L == 12) write.csv(sims, "results/bootstrap_draws_L12_R.csv", row.names = FALSE)
   p  <- mean(sims[, "D"] > 0)
   rows[[as.character(L)]] <- data.frame(
     block_len   = L,
